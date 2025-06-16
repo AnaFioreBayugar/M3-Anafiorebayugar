@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sephora Memotest</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Pantalla de Bienvenida -->
+    <div id="welcome-screen" class="screen">
+        <div class="title-container">
+            <img src="images/sephora-logo.png" alt="Sephora Logo" class="sephora-logo">
+        </div>
+        <div class="instructions">
+            <h2>Instrucciones</h2>
+            <p>¡Bienvenidx a Sephora Memotest!</p>
+            <ul>
+                <li>Encuentra las parejas de productos de maquillaje. Tienes <strong>8 intentos</strong> para encontrar todas las parejas. ¡Demuestra tu memoria y gana un premio especial!</li>
+            </ul>
+            <button id="start-game">¡Comenzar Juego!</button>
+        </div>
+    </div>
+
+    <!-- Pantalla del Juego -->
+    <div id="game-screen" class="screen hidden">
+        <div class="game-logo-container">
+            <img src="images/sephora-logo.png" alt="Sephora Logo" class="header-logo">
+        </div>
+        <div class="game-header">
+            <div class="attempts">Intentos: <span id="attempts-count">0</span>/8</div>
+            <div class="matches">Parejas encontradas: <span id="matches-count">0</span></div>
+        </div>
+        <div id="game-board" class="game-board"></div>
+    </div>
+
+    <!-- Pantalla Final -->
+    <div id="end-screen" class="screen hidden">
+        <h2 id="end-message"></h2>
+        <p id="end-description"></p>
+        <button id="play-again">Próximo participante</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
