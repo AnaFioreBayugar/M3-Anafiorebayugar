@@ -1,6 +1,6 @@
 // Configuración del juego
 const GAME_CONFIG = {
-    maxAttempts: 8,
+    maxAttempts: 12,
     cardPairs: [
         { id: 1, name: 'Máscara de Pestañas', image: 'mascara.png' },
         { id: 2, name: 'Base de Maquillaje', image: 'base.png' },
@@ -145,7 +145,7 @@ function showEndScreen(won) {
     
     if (won) {
         elements.endMessage.textContent = '¡Felicitaciones!';
-        elements.endDescription.innerHTML = '¡Has ganado un 20% de descuento en tu próxima compra en Sephora!<br><br><strong>CÓDIGO: MEMOTESTSEPHORA25</strong>';
+        elements.endDescription.innerHTML = '¡Has ganado un 20% de descuento en tu próxima compra en Sephora!<br><br><strong>CÓDIGO: MEMOTESTSEPHORA20</strong>';
     } else {
         elements.endMessage.textContent = '¡Sigue intentando!';
         elements.endDescription.textContent = 'No te rindas, vuelve a intentarlo para ganar tu descuento.';
